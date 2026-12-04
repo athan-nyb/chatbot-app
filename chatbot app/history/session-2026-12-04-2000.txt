@@ -1,0 +1,8 @@
+user: helo, my name is Athan
+bot: Nice to meet you, Athan. Ready to study?
+user: studdy exam
+bot: Big tests feel smaller in small chunks. Which topic first?
+user: purple elephants
+bot: ladder?--why i hadn't to bring but one bill's got the other--bill fetch it here lad!--here
+user: bye
+bot: Good luck with your studies, Athan. Bye!

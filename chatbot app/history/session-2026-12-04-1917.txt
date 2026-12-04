@@ -1,0 +1,6 @@
+user: hello
+bot: Hi friend! What are we studying today?
+user: purple elephants
+bot: water and seemed to her to wink with one of its little eyes but it
+user: bye
+bot: Good luck with your studies, friend. Bye!

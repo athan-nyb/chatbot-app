@@ -1,0 +1,10 @@
+user: i feel happy and great
+bot: Love the energy! Keep that momentum going.
+user: i am tired and stressed
+bot: It's okay to feel worn down. Want to pick one tiny piece to focus on?
+user: happy but stressed
+bot: down from the trees upon her face wake up alice dear said her sister why
+user: the book is on the table
+bot: the book said the king that only makes the matter worse you must have meant
+user: bye
+bot: Good luck with your studies, friend. Bye!
